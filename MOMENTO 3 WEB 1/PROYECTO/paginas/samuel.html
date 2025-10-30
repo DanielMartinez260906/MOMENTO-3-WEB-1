@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samuel - Ideas para el Tiempo Libre</title>
+    <link rel="stylesheet" href="../estilos/estilos-principales.css">
+    <link rel="stylesheet" href="../estilos/samuel.css">
+    <link rel="icon" type="image/png" href="../IMG/api.png">
+</head>
+<body>
+    <header>
+        <div class="encabezado-flex">
+            <div class="titulo-sitio">
+                <img class="logo-sitio" src="../IMG/api.png" alt="Logo del proyecto">
+                <span>Actividades por Samuel</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a class="enlace-navegacion" href="../inicio.html">Inicio</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="contenedor-general">
+        <section class="seccion-inicio">
+            <div class="columna-inicio">
+                <h1>Inspírate con nuevas actividades</h1>
+                <p>Con un clic obtienes recomendaciones reales desde Bored API. Cada actividad incluye categoría, número recomendado de participantes y un indicador de esfuerzo.</p>
+            </div>
+        </section>
+
+        <main>
+            <div class="seccion-boton">
+                <button id="boton-actividad" class="boton" type="button">Sugerir actividad</button>
+            </div>
+
+            <div id="panel-estado" class="indicador-carga" style="display:none;"></div>
+
+            <article id="tarjeta-actividad" class="contenedor-actividad" style="display:none;">
+                <h2>Propuesta del momento</h2>
+                <p id="texto-actividad" class="texto-actividad"></p>
+                <div class="detalles-actividad">
+                    <span>Tipo: <strong id="tipo-actividad"></strong></span>
+                    <span>Participantes sugeridos: <strong id="participantes-actividad"></strong></span>
+                    <span>Accesibilidad (0 fácil - 1 difícil): <strong id="accesibilidad-actividad"></strong></span>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Proyecto de Integración de API - Samuel</p>
+    </footer>
+
+    <script src="../scripts/samuel/actividades.js" defer></script>
+</body>
+</html>

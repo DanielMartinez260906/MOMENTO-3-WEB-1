@@ -1,0 +1,217 @@
+/* Estilos particulares para la vista de Daniel (PokéAPI) */
+
+.seccion-busqueda{
+    background: var(--tarjeta);
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px var(--sombra);
+    margin-bottom: 30px;
+}
+
+.seccion-busqueda h2{
+    margin-top:0;
+    color:var(--acento);
+}
+
+.contenedor-busqueda{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.campo-busqueda{
+    flex:1;
+    min-width:240px;
+    padding:12px 16px;
+    border:2px solid #e0e7ff;
+    border-radius:12px;
+    font-size:1rem;
+    transition:border-color 0.3s;
+}
+
+.campo-busqueda:focus{
+    outline:none;
+    border-color:var(--acento);
+}
+
+.tarjeta-pokemon{
+    background: var(--tarjeta);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 40px var(--sombra);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.encabezado-pokemon{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    padding-bottom:15px;
+    border-bottom:2px solid #e0e7ff;
+}
+
+.encabezado-pokemon h2{
+    margin:0;
+    color:var(--acento);
+    font-size:2rem;
+}
+
+.identificador-pokemon{
+    background:linear-gradient(135deg,var(--acento),#8b5cf6);
+    color:#fff;
+    padding:8px 16px;
+    border-radius:8px;
+    font-weight:700;
+}
+
+.imagen-pokemon{
+    text-align:center;
+    margin:20px 0;
+    background:linear-gradient(180deg,#f0f4ff 0%,#e0e7ff 100%);
+    border-radius:12px;
+    padding:20px;
+}
+
+.imagen-pokemon img{
+    max-width:250px;
+    height:auto;
+    filter:drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+}
+
+.listado-informacion{
+    margin:20px 0;
+}
+
+.fila-informacion{
+    display:flex;
+    justify-content:space-between;
+    padding:12px 0;
+    border-bottom:1px solid #e0e7ff;
+}
+
+.fila-informacion .etiqueta{
+    font-weight:600;
+    color:var(--texto-suave);
+}
+
+.fila-informacion .valor{
+    font-weight:500;
+    color:var(--texto-oscuro);
+}
+
+.tipos{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+.etiqueta-tipo{
+    padding:4px 12px;
+    border-radius:6px;
+    font-size:0.85rem;
+    font-weight:600;
+    color:#fff;
+    text-transform:uppercase;
+}
+
+/* Colores por tipo */
+.etiqueta-tipo.normal { background:#A8A878; }
+.etiqueta-tipo.fire { background:#F08030; }
+.etiqueta-tipo.water { background:#6890F0; }
+.etiqueta-tipo.electric { background:#F8D030; color:#333; }
+.etiqueta-tipo.grass { background:#78C850; }
+.etiqueta-tipo.ice { background:#98D8D8; }
+.etiqueta-tipo.fighting { background:#C03028; }
+.etiqueta-tipo.poison { background:#A040A0; }
+.etiqueta-tipo.ground { background:#E0C068; }
+.etiqueta-tipo.flying { background:#A890F0; }
+.etiqueta-tipo.psychic { background:#F85888; }
+.etiqueta-tipo.bug { background:#A8B820; }
+.etiqueta-tipo.rock { background:#B8A038; }
+.etiqueta-tipo.ghost { background:#705898; }
+.etiqueta-tipo.dragon { background:#7038F8; }
+.etiqueta-tipo.dark { background:#705848; }
+.etiqueta-tipo.steel { background:#B8B8D0; }
+.etiqueta-tipo.fairy { background:#EE99AC; }
+
+.bloque-estadisticas{
+    margin:25px 0;
+}
+
+.bloque-estadisticas h3{
+    color:var(--acento);
+    margin-bottom:15px;
+}
+
+.fila-estadistica{
+    margin-bottom:12px;
+}
+
+.nombre-estadistica{
+    display:block;
+    font-weight:600;
+    color:var(--texto-suave);
+    margin-bottom:4px;
+    font-size:0.9rem;
+}
+
+.contenedor-barra{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.barra-estadistica{
+    flex:1;
+    height:10px;
+    background:#e0e7ff;
+    border-radius:5px;
+    overflow:hidden;
+}
+
+.relleno-estadistica{
+    height:100%;
+    background:linear-gradient(90deg,var(--acento),#8b5cf6);
+    transition:width 0.5s ease;
+}
+
+.valor-estadistica{
+    font-weight:700;
+    color:var(--acento);
+    min-width:40px;
+    text-align:right;
+}
+
+.bloque-habilidades{
+    margin:25px 0;
+}
+
+.bloque-habilidades h3{
+    color:var(--acento);
+    margin-bottom:15px;
+}
+
+.lista-habilidades{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.etiqueta-habilidad{
+    background:#e0e7ff;
+    color:var(--acento);
+    padding:8px 16px;
+    border-radius:8px;
+    font-weight:600;
+    font-size:0.9rem;
+}
+
+@media (max-width:600px){
+    .tarjeta-pokemon{padding:20px;}
+    .encabezado-pokemon h2{font-size:1.5rem;}
+    .imagen-pokemon img{max-width:200px;}
+    .contenedor-busqueda{flex-direction:column;}
+    .campo-busqueda{min-width:100%;}
+}

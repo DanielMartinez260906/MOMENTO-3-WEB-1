@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel - Explorador PokéAPI</title>
+    <link rel="stylesheet" href="../estilos/estilos-principales.css">
+    <link rel="stylesheet" href="../estilos/daniel.css">
+    <link rel="icon" type="image/png" href="../IMG/api.png">
+</head>
+<body>
+    <header>
+        <div class="encabezado-flex">
+            <div class="titulo-sitio">
+                <img class="logo-sitio" src="../IMG/api.png" alt="Logo del proyecto">
+                <span>Pokémon por Daniel</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a class="enlace-navegacion" href="../inicio.html">Inicio</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="contenedor-general">
+        <section class="seccion-inicio">
+            <div class="columna-inicio">
+                <h1>Descubre Pokémon en segundos</h1>
+                <p>Busca a tu Pokémon favorito por nombre o número, o deja que la suerte elija uno aleatorio. La información proviene directamente de la PokéAPI.</p>
+            </div>
+        </section>
+
+        <main>
+            <section class="seccion-busqueda">
+                <h2>Consulta un Pokémon</h2>
+                <div class="contenedor-busqueda">
+                    <input id="entrada-busqueda" class="campo-busqueda" type="text" placeholder="Ejemplo: pikachu o 25">
+                    <button id="boton-buscar" class="boton" type="button">Buscar</button>
+                    <button id="boton-aleatorio" class="boton boton-secundario" type="button">Aleatorio</button>
+                </div>
+            </section>
+
+            <div id="panel-estado" class="indicador-carga" style="display:none;"></div>
+            <div id="contenedor-resultados"></div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Proyecto de Integración de API - Daniel</p>
+    </footer>
+
+    <script src="../scripts/daniel/pokemon.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+/* Estilos particulares para la vista de Samuel (Bored API) */
+
+.contenedor-actividad{
+    max-width:580px;
+    margin:0 auto;
+    background:var(--tarjeta);
+    border-radius:18px;
+    padding:28px;
+    box-shadow:0 8px 28px var(--sombra);
+    text-align:center;
+}
+
+.contenedor-actividad h2{
+    margin-top:0;
+    color:var(--acento);
+}
+
+.texto-actividad{
+    font-size:1.2rem;
+    color:var(--texto-oscuro);
+    margin:18px 0;
+    line-height:1.6;
+}
+
+.detalles-actividad{
+    display:grid;
+    gap:12px;
+    background:#eef2ff;
+    padding:18px;
+    border-radius:12px;
+    margin-top:14px;
+}
+
+.detalles-actividad span{
+    font-weight:600;
+    color:var(--texto-suave);
+}
+
+.detalles-actividad strong{
+    color:var(--texto-oscuro);
+}
+
+@media (max-width:600px){
+    .contenedor-actividad{padding:22px;}
+}
